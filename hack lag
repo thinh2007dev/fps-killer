@@ -252,7 +252,7 @@ end
 
 -- // Auto fire variables
 local auto_fire_connection
-local shots_per_burst = 50
+local shots_per_burst = 100
 local burst_delay = 0.1
 
 -- // Function to fire multiple shots
